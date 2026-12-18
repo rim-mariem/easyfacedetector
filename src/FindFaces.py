@@ -1,9 +1,3 @@
-'''
-Created on 28.07.2010
-
-@author: aval
-'''
-
 import Image
 import ImageDraw
 
